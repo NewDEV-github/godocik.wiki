@@ -33,3 +33,5 @@ lecz umożliwiają one również dodawanie tzw. "kard" z własnymi pomysłami co
 # Opisy gałęzi
 ### main
 * Główna gałąź dla stabilnych wersji
+### developer
+* Gałąź dla wersji rozwojowej, deweloperskiej, ktora nie jest w 100% stabilna
