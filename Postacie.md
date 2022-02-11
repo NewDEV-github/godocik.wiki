@@ -1,4 +1,5 @@
 * Postać musi walczyć tylko korzystając ze swojego AI
+* Paczka komend do AI, jakie programista może użyć będzie z góry ustalona. 
 * Z każdej strony musi być możliwe uderzenie w postać 
 * Blok oznacza niewrażliwość z jednej strony (w kierunku, w którym jest zwrócona) 
 * Postać może skakać 
