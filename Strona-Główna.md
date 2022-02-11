@@ -2,6 +2,9 @@
 ## Opiekunowie projektu
 ### Główny opiekun
 ## Maestro grafiki
+* OshQ
+### Animacje
+* Maikha
 ### Poziomy
 ### UI
 ## Udźwiękowienie
@@ -13,6 +16,9 @@ N/A
 * [DoS](https://github.com/JezSonic)
 ## Twórca poziomów
 ## Niezawodni programiści
+* Torba
+* DoS
+* OshQ
 ### UI
 ### Poziomy
 ### Postacie
