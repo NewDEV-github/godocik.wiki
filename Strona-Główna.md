@@ -21,6 +21,7 @@ N/A
 * OshQ
 ### UI
 ### Poziomy
+* [Torba](https://github.com/Janakanty)
 ### Postacie
 
 ***
