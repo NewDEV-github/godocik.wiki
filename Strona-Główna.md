@@ -6,11 +6,11 @@
 ### UI
 ## Udźwiękowienie
 ### Poziomy
-* [@JezSonic](https://github.com/JezSonic)
+* [DoS](https://github.com/JezSonic)
 ### UI
 N/A
 ### SFX
-* [@JezSonic](https://github.com/JezSonic)
+* [DoS](https://github.com/JezSonic)
 ## Twórca poziomów
 ## Niezawodni programiści
 ### UI
