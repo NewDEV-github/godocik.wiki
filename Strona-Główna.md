@@ -17,7 +17,7 @@ N/A
 ## Twórca poziomów
 ## Niezawodni programiści
 * Torba
-* DoS
+* [DoS](https://github.com/JezSonic)
 * OshQ
 ### UI
 ### Poziomy
