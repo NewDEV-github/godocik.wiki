@@ -41,3 +41,11 @@ lecz umożliwiają one również dodawanie tzw. "kard" z własnymi pomysłami co
 * Główna gałąź dla stabilnych wersji
 ### developer
 * Gałąź dla wersji rozwojowej, deweloperskiej, ktora nie jest w 100% stabilna
+
+***
+
+# Wnoszenie zmian
+### Pull request
+* Najlepiej zrobić własny branch do danej gałęzi o nazwie <nazwauzytkownika>-<nazwaficzera/opiszmian> i zrobić z niego pull request
+* Do zatwierdzenia pull requestu są wymagane conajmniej 2 zatwierdzenia zmian. W pull requescie mile widziany jest opis ficzera/zmian oraz odpowiednio dodane Labele (ewentualne zmiany w Labelach, treści, tytule, Milestoneach i Projektach można wprowadzić później)
+* Po 2 pozytywnych zatwierdzeniach można mergować pull request a później usunąć branch o nazwie <nazwauzytkownika>-<nazwaficzera/opiszmian>
