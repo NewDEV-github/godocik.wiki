@@ -1,6 +1,8 @@
 # Główni winowajcy
 ## Opiekunowie projektu
 ### Główny opiekun
+## Twórcy poziomów
+* kernik
 ## Maestro grafiki
 * OshQ
 ### Animacje
@@ -19,17 +21,19 @@ N/A
 * Torba
 * [DoS](https://github.com/JezSonic)
 * OshQ
+* Kandif
 ### UI
 ### Poziomy
 * [Torba](https://github.com/Janakanty)
 ### Postacie
+* kernik
 
 ***
 
 # Przepływ prac
 ## Projekty
 * W Projektach znajdują się informacje i listy to-do, które w założeniu trzeba wypełnić przed wydaniem danej wersji,   
-lecz umożliwiają one również dodawanie tzw. "kard" z własnymi pomysłami co do projektu itd.
+lecz umożliwiają one również dodawanie tzw. "card'ów" z własnymi pomysłami co do projektu itd.
 ## Kamienie milowe (milestones)
 * Podobne do Projektów lecz w bardziej okrojonej formie. Pozwalają one sprawdzić co zostało do ukończenia kamienia milowego, a tym samym co zostało w założeniu do wydania danej wersji
 ## Labels
@@ -42,7 +46,8 @@ lecz umożliwiają one również dodawanie tzw. "kard" z własnymi pomysłami co
 * Główna gałąź dla stabilnych wersji
 ### developer
 * Gałąź dla wersji rozwojowej, deweloperskiej, ktora nie jest w 100% stabilna
-
+### gałęzie własne
+* W tych gałęziach każdy z nas dodaje różne rzeczy, które po zatwierdzeniu pull requestu odpowiedniego mogą być mergowane do gałęzi "developer"
 ***
 
 # Wnoszenie zmian
