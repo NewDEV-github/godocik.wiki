@@ -22,11 +22,11 @@ var song_full = "res://content/audio/hill/hill.mp3"
 ```
 
 Now let's describe it's variables   
-**All of those variables are required. If You don't need them, leave them blank, like `""`, or `[""]`**
-`song_intros` - contains an array of paths to files to be used as intro for song, when more of one is specified, `AudioPlayer` will pick random one
-`song_endings` - contains an array of paths to files to be used as endings for song, when more of one is specified, `AudioPlayer` will pick random one
-`song_middle` - contains path to fhe file with the middle part of the song
-`song_full` - contains path to the file with full song
+**All of those variables are required. If You don't need them, leave them blank, like `""`, or `[""]`**   
+`song_intros` - contains an array of paths to files to be used as intro for song, when more of one is specified, `AudioPlayer` will pick random one   
+`song_endings` - contains an array of paths to files to be used as endings for song, when more of one is specified, `AudioPlayer` will pick random one   
+`song_middle` - contains path to fhe file with the middle part of the song   
+`song_full` - contains path to the file with full song   
 
 (TBC)
 #### Playing song
