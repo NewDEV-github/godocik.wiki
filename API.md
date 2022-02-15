@@ -71,6 +71,19 @@ Just like above ;3
 #### Stopping song
 It just stops ALL `AudioStreamPLayer` nodes in the singleton, nothing more to say ;3
 
+### Adding new song or sfx
+1. Configure the `init.gd` file inside `res://content/audio/<song_name>/init.gd` directory as You need
+2. Put all needed audio files
+3. Go to `res://content/scripts/singletons/audio_player.gd` and find `Sfx` or `Song` enumerator
+4. Add new key inside the enumerator with value greater by one that previous key, like:
+```gdscript
+enum Songs {
+   Hill: 0,
+   MyNewSong: 1
+}
+```
+5. find `_song_indexes` or `_sfx_indexes` variable, and modify them by adding new key, wich you have added for key in enumerator in previous step, and as key value add the `<song_name>` part from `res://content/audio/<song_name>/init.gd`
+6. Should work, Good Luck with that 😛 
 ### Examples
 #### Playing a full song
 ```gdscript
