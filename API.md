@@ -60,4 +60,16 @@ Just like above ;3
 It just stops ALL `AudioStreamPLayer` nodes in the singleton, nothing more to say ;3
 
 ### Examples
+#### Playing a full song
+```gdscript
+extends Node
+func _ready():
+	AudioPlayer.play_full_song(AudioPlayer.Songs.Hill)
+```
+#### Playing a song partially
+```gdscript
+extends Node
+func _ready():
+	AudioPlayer.play_song(AudioPlayer.Songs.Hill)
+```
 ### Functions
