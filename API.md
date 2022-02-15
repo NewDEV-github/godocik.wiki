@@ -7,8 +7,7 @@ set loop for the middle part
 #### `play_song` and other similar `play_` functions
 When you call `play_song` function, in it's first parameter, you define song name.
 It looks like `AudioPlayer.Songs.Hill` - it's an enumerator. Then by enumerator Singleton looks up   
-for directory, where song data is placed, and loads `init.gd` script, wich have to be inside song directory.   
-For more refer to (blah blah blah xd, i'll fill that out later)
+for directory, where song data is placed, and loads `init.gd` script, wich have to be inside song directory.     
 #### `init.gd` file
 After loading that file, singleton takes it's variables and takes them to the `play_song` or `play_full_song` functions.
 Full file should look just like that, noting more is not needed.
@@ -23,10 +22,10 @@ var song_full = ["res://content/audio/hill/hill.mp3"]
 
 Now let's describe it's variables   
 **All of those variables are required. If You don't need them, leave them blank, like `""`, or `[""]`**   
-`song_intros` - contains an array of paths to files to be used as intro for song, when more of one is specified, `AudioPlayer` will pick random one   
-`song_endings` - contains an array of paths to files to be used as endings for song, when more of one is specified, `AudioPlayer` will pick random one   
-`song_middle` - contains an array of paths to files to be used as the middle part of the song, when more of one is specified, `AudioPlayer` will pick random one   
-`song_full` - contains an array of paths to files to be used as full song, when more of one is specified, `AudioPlayer` will pick random one   
+* `song_intros` - contains an array of paths to files to be used as intro for song, when more of one is specified, `AudioPlayer` will pick random one   
+* `song_endings` - contains an array of paths to files to be used as endings for song, when more of one is specified, `AudioPlayer` will pick random one   
+* `song_middle` - contains an array of paths to files to be used as the middle part of the song, when more of one is specified, `AudioPlayer` will pick random one   
+* `song_full` - contains an array of paths to files to be used as full song, when more of one is specified, `AudioPlayer` will pick random one   
 
 ***
 
