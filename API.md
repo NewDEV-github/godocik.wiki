@@ -85,3 +85,43 @@ func _ready():
 	AudioPlayer.play_song(AudioPlayer.Songs.Hill)
 ```
 ### Functions
+#### play_song
+Plays partially song by given song idx. You can use built-in `Song` enumerator to pick songs, e.g. `AudioPlayer.play_song(AudioPlayer.Songs.Hill)`
+```gdscript
+AudioPlayer.play_song(song_idx:int, play_intro:bool=true, play_ending:bool=true, loop_middle:bool=true)
+```
+#### play_full_song
+Plays full song by given song idx. You can use built-in `Song` enumerator to pick songs, e.g. `AudioPlayer.play_full_song(AudioPlayer.Songs.Hill)`
+```gdscript
+AudioPlayer.play_full_song(song_idx:int)
+```
+#### stop_song
+Stops any playing song
+```gdscript
+AudioPlayer.stop_song()
+```
+#### pause_song
+Pauses or unpauses any playing songs
+```gdscript
+AudioPlayer.pause_song(paused:bool=true)
+```
+#### stop_sfx
+Stops any playing sfx effects
+```gdscript
+AudioPlayer.stop_sfx()
+```
+#### pause_sfx
+Pauses or unpauses any playing sfx effects
+```gdscript
+AudioPlayer.pause_sfx(paused:bool=true)
+```
+#### play_sfx
+Plays sfx by given sfx idx. You can use built-in `Sfx` enumerator to pick effects, e.g. `AudioPlayer.play_sfx(AudioPlayer.Sfx.NonExistingSfx)`
+```gdscript
+AudioPlayer.play_sfx(sfx_idx:int)
+```
+### play_song_ending
+Plays ending part of the currently being played song.
+```gdscript
+AudioPlayer.play_song_ending()
+```
