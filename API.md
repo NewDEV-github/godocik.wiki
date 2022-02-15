@@ -17,19 +17,47 @@ extends Node
 
 var song_intros = ["res://content/audio/hill/hill_intro1.mp3", "res://content/audio/hill/hill_intro2.mp3"]
 var song_endings = ["res://content/audio/hill/hill_ending.mp3"]
-var song_middle = "res://content/audio/hill/hill_middle.mp3"
-var song_full = "res://content/audio/hill/hill.mp3"
+var song_middle = ["res://content/audio/hill/hill_middle.mp3"]
+var song_full = ["res://content/audio/hill/hill.mp3"]
 ```
 
 Now let's describe it's variables   
 **All of those variables are required. If You don't need them, leave them blank, like `""`, or `[""]`**   
 `song_intros` - contains an array of paths to files to be used as intro for song, when more of one is specified, `AudioPlayer` will pick random one   
 `song_endings` - contains an array of paths to files to be used as endings for song, when more of one is specified, `AudioPlayer` will pick random one   
-`song_middle` - contains path to fhe file with the middle part of the song   
-`song_full` - contains path to the file with full song   
+`song_middle` - contains an array of paths to files to be used as the middle part of the song   
+`song_full` - contains an array of paths to files to be used as full song   
 
-(TBC)
 #### Playing song
+When `AudioPlayer` is called to play song, it gets song index from enumerator   
+With sound index and special dictionary containing song names for each index, like:
+```gdscript
+var _song_indexes = {
+	"0": "hill"
+}
+```
+It just takes song name by index You gave at 1st argument of each `play_song` or `play_sfx` function   
+With song name it is searching inside `res://contents/audio/<song_name>/` for the `init.gd` file wich was described previously.   
+Before playing singleton copys data from variables in `init.gd` file and parses them into Dictionary   
+With data of song You want to play in that dictionary now it can play song.   
+
+* Playing song from parts
+
+After searching for data it takes paths to files You entered in `init.gd` file, randomize them from arrays, and after randomizing   
+it just loads them as stream data for specific `AudioStreamPlayer` nodes inside the singleton, and play the music.   
+
+Meanwhile it also creates an temporary queue, so when e.g. middle part is finished, it checks that the ending part is also in the queue, plays that part if so and removes middle part from queue
+
+When ending was played, the queue is cleared
+
+* PLaying song from file
+
+After searching for data it takes paths to files You entered in `init.gd` file, randomize them from array, and after randomizing   
+it just loads randomized file as stream data for specific `AudioStreamPlayer` node inside the singleton, and play the music.
+Just like above ;3
+   
 #### Stopping song
+It just stops ALL `AudioStreamPLayer` nodes in the singleton, nothing more to say ;3
+
 ### Examples
 ### Functions
