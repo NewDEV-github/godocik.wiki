@@ -4,7 +4,7 @@ This Singleton plays SFX and music, but it also can do some extra things
 e.g. We can play song splitted into parts and select to play or not intro and ending of the song or   
 set loop for the middle part
 ### How it works
-#### `play_song` function
+#### `play_song` and other similar `play_` functions
 When you call `play_song` function, in it's first parameter, you define song name.
 It looks like `AudioPlayer.Songs.Hill` - it's an enumerator. Then by enumerator Singleton looks up   
 for directory, where song data is placed, and loads `init.gd` script, wich have to be inside song directory.   
