@@ -36,7 +36,7 @@ extends Node
 var sfx_file = ["res://content/audio/sfx_test/niemamnietu.lol"]
 ```
 It also has one specific variable
-`sfx_file` - contains an array of paths to files to be used as the sound effect, when more of one is specified, `AudioPlayer` will pick random one   
+* `sfx_file` - contains an array of paths to files to be used as the sound effect, when more of one is specified, `AudioPlayer` will pick random one   
 
 
 #### Playing song
