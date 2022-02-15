@@ -25,8 +25,20 @@ Now let's describe it's variables
 **All of those variables are required. If You don't need them, leave them blank, like `""`, or `[""]`**   
 `song_intros` - contains an array of paths to files to be used as intro for song, when more of one is specified, `AudioPlayer` will pick random one   
 `song_endings` - contains an array of paths to files to be used as endings for song, when more of one is specified, `AudioPlayer` will pick random one   
-`song_middle` - contains an array of paths to files to be used as the middle part of the song   
-`song_full` - contains an array of paths to files to be used as full song   
+`song_middle` - contains an array of paths to files to be used as the middle part of the song, when more of one is specified, `AudioPlayer` will pick random one   
+`song_full` - contains an array of paths to files to be used as full song, when more of one is specified, `AudioPlayer` will pick random one   
+
+***
+
+For SPX Effects, file looks a bit differrent:
+```gdscript
+extends Node
+
+var sfx_file = ["res://content/audio/sfx_test/niemamnietu.lol"]
+```
+It also has one specific variable
+`sfx_file` - contains an array of paths to files to be used as the sound effect, when more of one is specified, `AudioPlayer` will pick random one   
+
 
 #### Playing song
 When `AudioPlayer` is called to play song, it gets song index from enumerator   
@@ -50,7 +62,7 @@ Meanwhile it also creates an temporary queue, so when e.g. middle part is finish
 
 When ending was played, the queue is cleared
 
-* PLaying song from file
+* Playing song from file
 
 After searching for data it takes paths to files You entered in `init.gd` file, randomize them from array, and after randomizing   
 it just loads randomized file as stream data for specific `AudioStreamPlayer` node inside the singleton, and play the music.
